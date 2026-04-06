@@ -6,6 +6,8 @@ function App() {
 				lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, doloremque!
 
 				edit 1
+
+				another commit this is the 2nd one
 			</h1>
 		</div>
 	)
